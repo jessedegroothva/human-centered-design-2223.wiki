@@ -88,7 +88,7 @@ Consider the value of features and how they improve the experience for different
 ***
 
 
-## week 1
+## Week 1
 ### **Brainstorm met Quenten en Melvin en ik:**
 * Een foto bibliotheek met foto’s van Eric waar hij zijn body language expressioneert
 * Memoji van Apple maar dan specifiek aangepast voor Eric
@@ -110,17 +110,17 @@ Op basis van de getypte tekst in het chatvenster, stelt de applicatie automatisc
 
 ![ezgif-4-d2d17c9321](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/e51d2d6c-e99b-41f2-83eb-f2357b474726)
 
-**### Prototypes Versie 1 Test video’s:**
+### **Prototypes Versie 1 Test video’s:**
 ![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/1c159c96-edcb-4026-aea5-b34a353357a8)
-`https://youtu.be/lQoaIH-r6hM`
+[Link naar video](https://youtu.be/lQoaIH-r6hM)
 
 ![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/200c0cdf-e228-4cb7-b0d3-5ea9eff67da3)
-`https://youtube.com/shorts/NdUr5ys9MrU?feature=share`
+[Link naar video](https://youtube.com/shorts/NdUr5ys9MrU?feature=share)
 
 ![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/bc9a9ceb-d52b-4a5e-adb5-9f1419489bcb)
-`https://www.dropbox.com/sh/bh5qys60vwa44zs/AAC0ZHoSHpByoligXYVKFmnRa?dl=0&preview=724_5777_01.MP4`
-`https://www.dropbox.com/sh/mlyxmd2v785qwl9/AADxwFPpSS2QQFBmt75fwQFda?dl=0&preview=724_5776_01.MP4`
-`https://www.dropbox.com/sh/yubwrgtdj3hudm2/AAAOAaz6rYnq8Vo_Gejh2U9ka?dl=0&preview=724_5778_01.MP4`
+[Link naar video](https://www.dropbox.com/sh/bh5qys60vwa44zs/AAC0ZHoSHpByoligXYVKFmnRa?dl=0&preview=724_5777_01.MP4)
+[Link naar video](https://www.dropbox.com/sh/mlyxmd2v785qwl9/AADxwFPpSS2QQFBmt75fwQFda?dl=0&preview=724_5776_01.MP4)
+[Link naar video](https://www.dropbox.com/sh/yubwrgtdj3hudm2/AAAOAaz6rYnq8Vo_Gejh2U9ka?dl=0&preview=724_5778_01.MP4)
 
 
 ## Vragen
@@ -160,16 +160,16 @@ Quenten, Melvin en ik hebben een aantal vragen voorbereid voor de eerste test, w
 * Eric blijkt over de nodige vaardigheden te beschikken voor het gebruik van een interface. Zo kan hij bijvoorbeeld goed overweg met zijn muispad.
 
 
-**Study situation:**
+### **Study situation:**
 Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegerlijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn linkerhand om te typen
 
-**Prioritise identity:**
+### **Prioritise identity:**
 Erik vind het moeilijk om te kiezen welke emojis hij wilt versturen. Als hij een emoji wilt versturen duurt het of heel lang om te zoeken naar de emoji die bij zijn gevoel past of hij gebruikt zijn standaart ‘saaie’ emojis die hij voor het laatst heeft gebruikt. Wat hij wilt is dat de keuze voor hem wordt gemaakt.
 
-**Ignore conventions:**
+### **Ignore conventions:**
 Wij willen het zo duidelijk mogelijk maken voor Erik om zijn gevoelens te kunnen uiten. Om dit zo specifiek mogelijk te maken voor Erik moeten wij een 0 meting houden om te zien hoe hij het nu doet.
 
-**Add nonsense:**
+### **Add nonsense:**
 Het was gelijk duidelijk hoe je een emoji moest selecteren toen hij geladen werd.
 
 
@@ -222,19 +222,19 @@ Bij de test met Giovanni zijn er een aantal dingen naar voren gekomen:
 
 
 ## Inclusive Design Principles
-**Study situation:**
+### **Study situation:**
 Omdat we in het eerste prototype zagen dat Erik te snel was met het versturen van zijn berichten wilden wij daar een oplossing voor vinden. Daarom hebben wij een tutorial toegevoegde als je de chatapp voor het eerste opent. Dit is niet alleen om te laten zien dat men moet wachten tot de emoji's zijn geladen, maar ook zodat Erik zijn toetsenboard gemakkelijk kan gebruiken i.p.v. de muispad die wat moeilijker te besturen is voor Erik.
 
-**Prioritise identity:**
+### **Prioritise identity:**
 Door de 0 meting van vorige week hebben wij uit kunnen vogelen hoe Erics proces verloopt. Hij is gevorderd in het sturen van berichten, waardoor het proces wat hij nu onderneemt vrij snel gaat. Om de emojis te kunnen gebruiken moet het proces iets slomer gemaakt worden.
 
-**Ignore conventions:**
+### **Ignore conventions:**
 De bedoelingen waren goed in de video, maar de tutorial valt te weinig op door de vele afleidingen die op het scherm staan. Dit zorgt ervoor dat de gebruikers snel worden afgeleid, het zorgt ook voor een te grote mental load waardoor de tutorial niet wordt gevolgd. Een geblurde achtergrond kan dit probleem oplossen.
 
-**Add nonsense:**
+### **Add nonsense:**
 Als het proces te snel gaat, kunnen de emojis niet geladen worden. Dit zorgt voor een onduidelijk en rommelig proces om je gevoelens en gestures te uitten.
 
-**Brainstorm**
+### **Brainstorm**
 * Bitmoji’s
 * Facial emotion recognition to emoticon
 
@@ -294,16 +294,16 @@ Deze versie is getest om te zien of het aan de verwachtingen van de gebruiker vo
 * Het icoon moet aan de rechterkant naast de verstuurknop om sneller de emoji's aan en uit te zetten
 
 ## Inclusive Design Principles
-**Study situation:**
+### **Study situation:**
 Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegelijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn rechterhand om te typen. Hij prefereert desktop als hij thuis is, daar gebruikt hij een pc die up-to-date is met de laatste ontwikkelingen van de browser (Google Chrome).
 
-**Prioritise identity:**
+### **Prioritise identity:**
 Omdat hij zelf niet veel moeite wilt doen om emojis te kiezen worden er nu emojis gesuggereerd om het proces vele malen sneller te maken. Deze emojis zaten tevens in de weg. Één van de redenen dat het in de weg staat is omdat het lang moet laden. Dit is opgelost door een aan- en uitknop toe te voegen waardoor de emojis niet worden geladen als hij het niet nodig heeft. 
 
-**Ignore conventions:**
+### **Ignore conventions:**
 Net zoals bij Whatsapp is er een knop waar je op moet drukken om emoji's te selecteren. Dit concept is dus ook bij de laatste versie toegevoegd. Als feedback kon ik het ontwerp zelfs nog beter maken door de knop dicht bij de sendknop te plaatsen zodat hij minder met zijn muis moet bewegen.
 
-**Add nonsense:**
+### **Add nonsense:**
 De aan- en uitknop zorgt voor minder mental load.
 
 
