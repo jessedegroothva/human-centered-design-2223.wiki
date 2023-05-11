@@ -6,38 +6,45 @@ Naam: Jesse de Groot
 Studentennummer: 500851180
 Docent: Koop Reynders
 
+
+***
+
+
 ## Inhoudsopgave
 ### week 1
-Brainstorm met Quenten en Melvin en ik:
-0 meting
-versie 1
-Eric test versie 1
-gestelde vragen tijdens interview
-ondervindingen
-Inclusive Design Principles
+* Brainstorm met Quenten en Melvin en ik:
+* 0 meting
+* versie 1
+* Eric test versie 1
+* gestelde vragen tijdens interview
+* ondervindingen
+* Inclusive Design Principles
 
 ### week 2
-verbeterde variant
-Versie 3 - Test Tingting
-ondervindingen tingitng
-verbeterpunten
-Versie 4 
-Versie 4 - Test Giovanni
-Ondervingingen Giovanni
-Inclusive Design Principles
-Brainstorm
+* verbeterde variant
+* Versie 3 - Test Tingting
+* ondervindingen tingitng
+* verbeterpunten
+* Versie 4 
+* Versie 4 - Test Giovanni
+* Ondervingingen Giovanni
+* Inclusive Design Principles
+* Brainstorm
 
 ### Week 3
-Gezamelijke test versie 5
-Ondervindingen
-Verbeterpunten
-Ideeën eigen versie maken
-Aanpassing versie 6
-Test versie 6
-Test versie 6
-Ondervindingen
-Verbeterpunten
-Inclusive Design Principles
+* Gezamelijke test versie 5
+* Ondervindingen
+* Verbeterpunten
+* Ideeën eigen versie maken
+* Aanpassing versie 6
+* Test versie 6
+* Test versie 6
+* Ondervindingen
+* Verbeterpunten
+* Inclusive Design Principles
+
+
+***
 
 
 ## Opdracht
@@ -77,6 +84,8 @@ Use familiar conventions and apply them consistently. If you have a convention t
 ### Add nonsense
 Consider the value of features and how they improve the experience for different users
 
+
+***
 
 
 ## week 1
@@ -121,24 +130,193 @@ Quenten, Melvin en ik hebben een aantal vragen voorbereid voor de eerste test, w
 
 
 * **Hoe druk je je nu uit bij berichten?**
-Eric wilt voornamelijk blije emoties tonen
+> Eric wilt voornamelijk blije emoties tonen
 * **Welke emoticons gebruik jij het meest in een chat-omgeving?**
-Hij heeft enorm veel emoticons terwijl hij licht vrolijk is.
+> Hij heeft enorm veel emoticons terwijl hij licht vrolijk is.
 * **Voor welk apparaat moeten we de oplossing bedenken?**
-Hij gebruikt onderweg en op school veel zijn mobiel, maar thuis prefereert hij zijn desktop.
+> Hij gebruikt onderweg en op school veel zijn mobiel, maar thuis prefereert hij zijn desktop.
 * **Hoe navigeer je op dat apparaat?**
-Eric’s hand blokkeert hij zich op apparaat
-Gestures ga je met een pen kunt doen werken fijn
-Telefoon ligt op tafel of in een houder op zijn stoel
+> Eric’s hand blokkeert hij zich op apparaat
+> Gestures ga je met een pen kunt doen werken fijn
+> Telefoon ligt op tafel of in een houder op zijn stoel
 * **Wat is je setup thuis?**
-Groot scherm zodat hij makkelijk dingen naast elkaar kan zetten.
+> Groot scherm zodat hij makkelijk dingen naast elkaar kan zetten.
 * **Hoe maak je een foto van jezelf?**
-Hij kan dit op 2 manieren doen. Hij kan zijn camera aanzetten en timen met een timer. Deze kan hij dan vasthouden en dan op de camera knop klikken en een selfie maken.
-Of hij zegt met Google Assistant: ‘Take a picture’
-Beide gevallen duurt het lang om een foto te maken
+> Hij kan dit op 2 manieren doen. Hij kan zijn camera aanzetten en timen met een timer. Deze kan hij dan vasthouden en dan op de camera knop klikken en een selfie maken.
+> Of hij zegt met Google Assistant: ‘Take a picture’
+> Beide gevallen duurt het lang om een foto te maken
 * **Wat zijn nog pijnpunten?**
-Bij situaties met veel beweging gaat dat pennetje veel heen en weer waardoor je mis klikt. In een overvolle trein is spraak vaan niet wenselijk
-Het is irritant dat Eric tijdens het typen naar zijn muis moet gaan en terug. Het zou fijn zijn als we een manier konden bedenken om te voorkomen dat hij zijn muis moet gebruiken voor het selecteren van een emoji
+> Bij situaties met veel beweging gaat dat pennetje veel heen en weer waardoor je mis klikt. In een overvolle trein is spraak vaan niet wenselijk
+> Het is irritant dat Eric tijdens het typen naar zijn muis moet gaan en terug. Het zou fijn zijn als we een manier konden bedenken om te voorkomen dat hij zijn muis moet gebruiken voor het selecteren van een emoji
+
+
+## Ondervindingen:
+* We hebben keyboard controls toegevoegd, zodat Eric de chatapplicatie volledig met het toetsenbord kan bedienen en geen muis hoeft te gebruiken.
+> We tonen automatisch de keyboard controls na het typen, zodat Eric deze gemakkelijk kan gebruiken.
+* Eric geeft aan dat hij liever geen emoticons wil gebruiken, dus we moeten nog een andere oplossing bedenken hiervoor.
+> Hoewel Eric tevreden was met de emoji-suggesties, lijkt het erop dat hij niet goed wist hoe hij zich kon uitdrukken met emoticons.
+> Overwegen Bitmojis te gebruiken omdat ze meer expressief zijn dan traditionele emoticons.
+* Op basis van Eric's reactie lijkt het erop dat hij zeer tevreden was met ons eerste prototype.
+* Eric blijkt over de nodige vaardigheden te beschikken voor het gebruik van een interface. Zo kan hij bijvoorbeeld goed overweg met zijn muispad.
+
+
+**Study situation:**
+Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegerlijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn linkerhand om te typen
+
+**Prioritise identity:**
+Erik vind het moeilijk om te kiezen welke emojis hij wilt versturen. Als hij een emoji wilt versturen duurt het of heel lang om te zoeken naar de emoji die bij zijn gevoel past of hij gebruikt zijn standaart ‘saaie’ emojis die hij voor het laatst heeft gebruikt. Wat hij wilt is dat de keuze voor hem wordt gemaakt.
+
+**Ignore conventions:**
+Wij willen het zo duidelijk mogelijk maken voor Erik om zijn gevoelens te kunnen uiten. Om dit zo specifiek mogelijk te maken voor Erik moeten wij een 0 meting houden om te zien hoe hij het nu doet.
+
+**Add nonsense:**
+Het was gelijk duidelijk hoe je een emoji moest selecteren toen hij geladen werd.
+
+
+***
+
+
+## Week 2
+## Verbeterde variant
+In deze tweede versie hebben we ervoor gekozen om keyboard shortcuts toe te voegen aan de rechterkant van het scherm. Dit is gedaan omdat Eric heeft aangegeven dat het gebruik van een muis niet heel fijn is voor hem. Door gebruik te maken van keyboard shortcuts kan hij de chatapplicatie bedienen zonder zijn muis te gebruiken:
+
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/edb5c914-6138-4590-82ab-f2872967ca6c)
+_[Link naar video](https://www.youtube.com/watch?v=SQ4qYzPWW-w)_
+
+
+**Versie 3 - Test Tingting**
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/fd1a1fd9-a0da-41c6-a386-8021a1675cf8)
+[Link naar video](https://youtu.be/zWsrKpoMAWE)
+
+Tijdens de tweede test was Eric afwezig wegens ziekte. Daarom hebben we een klasgenoot gevraagd om onze app te testen. Uit deze test kwamen waardevolle feedbackpunten naar voren, zoals de behoefte aan meer customization-opties en het makkelijker kunnen selecteren van Bitmojis.
+
+## Ondervindingen Tingting
+Helaas blijkt dat de tutorial niet wordt gezien of genegeerd wordt.
+Eric kan niet goed zien dat er nog meer emoticons geladen worden om suggesties te doen, wat tot verwarring kan leiden.
+
+
+## Verbeterpunten
+* De tutorial duidelijker maken
+> Backdrop toevoegen om duidelijk te maken dat er nog emoticons geladen worden.
+> > Dit vermindert mentale belasting en helpt Eric om zich beter te concentreren op wat echt belangrijk is.
+* Verbetering aanbrengen in de gebruikersinterface om duidelijker aan te geven dat er emoticons beschikbaar zijn om toe te voegen aan de berichten.
+> Bij het eerste gebruik van de app moet de send button gedisabled blijven totdat de tutorial is gevolgd door Eric.
+
+
+**Versie 4**
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/26b2ec37-ae4e-4626-9d2e-c5a04a7d7084)
+[Link naar video](https://www.youtube.com/watch?v=dZhKq4gcc54)
+
+**Versie 4 - Test Giovanni**
+Wij hebben een klasgenoot gevraagd (Giovanni) om het prototype te testen omdat Eric ziek is.
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/200280ec-1eed-4b25-b793-e0bf703961a6)
+[Link naar video](https://www.youtube.com/watch?v=Rr582UV6KXg)
+
+## Ondervindingen Giovanni
+Bij de test met Giovanni zijn er een aantal dingen naar voren gekomen:
+* De tutorial is niet duidelijk genoeg over hoe de app werkt.
+> Het is niet duidelijk of je op de knoppen op het scherm moet klikken of het toetsenbord moet gebruiken.
+> Het is niet duidelijk dat de tutorial gevolgd moet worden voordat je een bericht kunt versturen.
+> Het is niet duidelijk hoe lang je moet wachten op de emoticons.
+> Bij het klikken met de muis op een emoticon moet de tutorial automatisch afgesloten worden.
+
+
+## Inclusive Design Principles
+**Study situation:**
+Omdat we in het eerste prototype zagen dat Erik te snel was met het versturen van zijn berichten wilden wij daar een oplossing voor vinden. Daarom hebben wij een tutorial toegevoegde als je de chatapp voor het eerste opent. Dit is niet alleen om te laten zien dat men moet wachten tot de emoji's zijn geladen, maar ook zodat Erik zijn toetsenboard gemakkelijk kan gebruiken i.p.v. de muispad die wat moeilijker te besturen is voor Erik.
+
+**Prioritise identity:**
+Door de 0 meting van vorige week hebben wij uit kunnen vogelen hoe Erics proces verloopt. Hij is gevorderd in het sturen van berichten, waardoor het proces wat hij nu onderneemt vrij snel gaat. Om de emojis te kunnen gebruiken moet het proces iets slomer gemaakt worden.
+
+**Ignore conventions:**
+De bedoelingen waren goed in de video, maar de tutorial valt te weinig op door de vele afleidingen die op het scherm staan. Dit zorgt ervoor dat de gebruikers snel worden afgeleid, het zorgt ook voor een te grote mental load waardoor de tutorial niet wordt gevolgd. Een geblurde achtergrond kan dit probleem oplossen.
+
+**Add nonsense:**
+Als het proces te snel gaat, kunnen de emojis niet geladen worden. Dit zorgt voor een onduidelijk en rommelig proces om je gevoelens en gestures te uitten.
+
+**Brainstorm**
+* Bitmoji’s
+* Facial emotion recognition to emoticon
+
+
+***
+
+
+## Week 3
+
+**Gezamenlijke test versie 5**
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/4996cd4b-6407-4f01-be74-8aa365e3135f)
+[Link naar video](https://www.youtube.com/watch?v=Xwmjzj9Me2I)
+
+## Ondervindingen
+Tijdens de test met de klasgenoot Giovanni bleek dat de tutorial grotendeels werd overgeslagen en dat hij de voorkeur gaf aan het gebruik van het touchpad. Wel ontdekten we een kleine bug in de applicatie, maar deze werd snel opgelost met behulp van een korte uitleg over de tutorial. Verrassend genoeg bleek dat Giovanni eigenlijk het toetsenbord helemaal niet gebruikte, waardoor onze aanname hierover onjuist was.
+
+* Emoticons in berichten zijn te klein volgens Giovanni.
+* Hij vindt dat 2 gesuggereerde emoticons soms te veel zijn, minstens één emoticon met de mogelijkheid om er meerdere te selecteren is ook goed.
+* Giovanni zou graag een knop hebben om de aanbevelingen te vernieuwen, maar over het algemeen zijn de suggesties al redelijk accuraat.
+* Standaard emoticon picker is niet nodig omdat de aanbevelingen voldoende zijn.
+* Hij wil een snelmenu met een toetsenbordtoets, waarbij de opties op het scherm verschijnen en je er een kunt kiezen met een toets.
+* Er moet een optie zijn om 1, 2 of 3 emoticons voor te stellen.
+* Er moet een knop zijn om emoticons aan en uit te zetten.
+
+## Verbeterpunten
+* Eric zou graag emoties willen kunnen aanpassen na het versturen van een bericht.
+* Eric is goed bekend met de pijltjestoetsen vanwege zijn verleden als gamer.
+* Voeg een EmojiPicker toe aan de lijst met aanbevolen emoticons.
+* Voeg een knop toe om de aanbevolen emoticons te verversen als ze niet voldoende zijn.
+* Overweeg om Emoji's aan te passen als hij ze al heeft verstuurd.
+* Pas de grootte van Emoji's aan op basis van de intensiteit van de emotie.
+
+## Ideeën (eigen versie)
+**Idee 1:** Tutorial weg & Emoticons niet standaard laten zien, maar achter een knop verstoppen. - Jesse
+**Idee 2:** Tutorial weg & Je laat alleen de eerste emoticon zien en bij het klikken op de eerste emoticon voegt de emoticon toe en krijg je de 2e te zien of je die ook wilt toevoegen. - Quenten
+**Idee 3: **Tutorial weg & Hij zou een knop willen die de recommendations refreshed - Melvin
+
+
+## Aanpassing versie 6
+Emoji's waren storend tijdens de gezamenlijke groepstest. Een knop is nu toegevoegd om ze aan en uit te zetten.
+
+**Versie 6:**
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/a1320c1c-9a5d-4b67-be2c-f09a5b71e643)
+[Link naar video](https://youtu.be/ZC85JMumRQk)
+
+**Test versie 6:**
+![image](https://github.com/jessedegroothva/human-centered-design-2223/assets/90199203/b331584a-3a8c-49ae-9af0-3d1740563cc2)
+[Link naar video](https://www.youtube.com/watch?v=J_R787wreDU)
+
+Deze versie is getest om te zien of het aan de verwachtingen van de gebruiker voldoet.
+
+## Ondervindingen
+* Eric is tevreden met de functionaliteit.
+* Hij heeft aangegeven dat hij het storend vindt dat de knop aan de andere kant van het scherm staat en dat hij liever zou willen dat alle interacties aan dezelfde kant van het scherm staan, in dit geval aan de rechterkant.
+
+## Verbeterpunten
+* Het icoon moet aan de rechterkant naast de verstuurknop om sneller de emoji's aan en uit te zetten
+
+## Inclusive Design Principles
+**Study situation:**
+Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegelijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn rechterhand om te typen. Hij prefereert desktop als hij thuis is, daar gebruikt hij een pc die up-to-date is met de laatste ontwikkelingen van de browser (Google Chrome).
+
+**Prioritise identity:**
+Omdat hij zelf niet veel moeite wilt doen om emojis te kiezen worden er nu emojis gesuggereerd om het proces vele malen sneller te maken. Deze emojis zaten tevens in de weg. Één van de redenen dat het in de weg staat is omdat het lang moet laden. Dit is opgelost door een aan- en uitknop toe te voegen waardoor de emojis niet worden geladen als hij het niet nodig heeft. 
+
+**Ignore conventions:**
+Net zoals bij Whatsapp is er een knop waar je op moet drukken om emoji's te selecteren. Dit concept is dus ook bij de laatste versie toegevoegd. Als feedback kon ik het ontwerp zelfs nog beter maken door de knop dicht bij de sendknop te plaatsen zodat hij minder met zijn muis moet bewegen.
+
+**Add nonsense:**
+De aan- en uitknop zorgt voor minder mental load.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
