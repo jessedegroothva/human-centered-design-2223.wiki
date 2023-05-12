@@ -296,6 +296,7 @@ Deze versie is getest om te zien of het aan de verwachtingen van de gebruiker vo
 
 ## Inclusive Design Principles
 ### **Study situation:**
+(hetzelfde als de vorige weken)
 Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegelijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn rechterhand om te typen. Hij prefereert desktop als hij thuis is, daar gebruikt hij een pc die up-to-date is met de laatste ontwikkelingen van de browser (Google Chrome).
 
 ### **Prioritise identity:**
