@@ -161,15 +161,16 @@ Quenten, Melvin en ik hebben een aantal vragen voorbereid voor de eerste test, w
 
 
 ### **Study situation:**
-Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegerlijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn linkerhand om te typen
+Hij moet zijn telefoon op de tafel leggen. Het is niet mogelijk voor Erik om zijn mobiel in zijn hand te houden en te typen tegerlijkertijd. Om te typen gebruikt hij een pen. Hij kan ook zonder pen typen, maar dan duurt het allemaal wat langer. Hij gebruikt zijn linkerhand om te typen. Thuis gebruikt Eric vaak zijn desktop om berichten te sturen. Daar geldt hetzelfde probleem dat het lastig is om emoji's te selecteren bij de passende situatie.
 
 ### **Prioritise identity:**
 Erik vind het moeilijk om te kiezen welke emojis hij wilt versturen. Als hij een emoji wilt versturen duurt het of heel lang om te zoeken naar de emoji die bij zijn gevoel past of hij gebruikt zijn standaart ‘saaie’ emojis die hij voor het laatst heeft gebruikt. Wat hij wilt is dat de keuze voor hem wordt gemaakt.
 
 ### **Ignore conventions:**
-Wij willen het zo duidelijk mogelijk maken voor Erik om zijn gevoelens te kunnen uiten. Om dit zo specifiek mogelijk te maken voor Erik moeten wij een 0 meting houden om te zien hoe hij het nu doet.
+Wij willen het zo duidelijk mogelijk maken voor Erik om zijn gevoelens te kunnen uiten. Om dit zo specifiek mogelijk te maken voor Eric moeten wij een 0 meting houden om te zien hoe hij het nu doet.
 
 ### **Add nonsense:**
+Als eerste versie heb ik AI toegevoegd om ervoor te zorgen dat in de situatie de juiste emojis worden gesuggereerd. Bij het testen van de eerste prototype kwam naar voren dat Eric veel plezier had in het kiezen van de juiste emoji's 
 Het was gelijk duidelijk hoe je een emoji moest selecteren toen hij geladen werd.
 
 
