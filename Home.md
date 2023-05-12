@@ -233,7 +233,7 @@ Door de 0 meting van vorige week hebben wij uit kunnen vogelen hoe Erics proces 
 De bedoelingen waren goed in de video, maar de tutorial valt te weinig op door de vele afleidingen die op het scherm staan. Dit zorgt ervoor dat de gebruikers snel worden afgeleid, het zorgt ook voor een te grote mental load waardoor de tutorial niet wordt gevolgd. Een geblurde achtergrond kan dit probleem oplossen.
 
 ### **Add nonsense:**
-Als het proces te snel gaat, kunnen de emojis niet geladen worden. Dit zorgt voor een onduidelijk en rommelig proces om je gevoelens en gestures te uitten.
+Als het proces te snel gaat, kunnen de emojis niet geladen worden. Dit zorgt voor een onduidelijk en rommelig proces om zijn gevoelens en gestures te uitten.
 
 ### **Brainstorm**
 * Bitmoji’s
